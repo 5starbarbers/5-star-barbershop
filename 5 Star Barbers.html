@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>5 Star Barbers | Barber in Failsworth, Manchester</title>
+<meta name="claude:search" content="Website for 5 Star Barbers, a local barbershop on Oldham Road in Failsworth, Manchester. Shows a price menu, Google reviews, today’s opening hours, a map link and walk-in details. Dark charcoal and gold barbershop look.">
+<meta name="description" content="5 Star Barbers, 718 Oldham Rd, Failsworth M35 9FD. Precision cuts, hot towel shaves and sharp fades. Walk-ins welcome.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { ink:'#09090B', card:'#18181B', gold:'#D97706' },
+  fontFamily: { head:['Oswald','Impact','sans-serif'], body:['Inter','system-ui','sans-serif'] }
+}}};
+</script>
+<style>
+  :root { --ink:#09090B; --card:#18181B; --gold:#D97706; --line:rgba(217,119,6,.28);
+    box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px); color-scheme:dark; }
+  html { scroll-behavior:smooth; scroll-padding-top:calc(76px + env(safe-area-inset-top,0px)); height:100%; }
+  body { background:var(--ink); color:#e4e4e7; font-family:Inter,system-ui,sans-serif; margin:0; }
+  body::before { content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); background:rgba(9,9,11,.95); z-index:60; }
+  .gold-border { border:1px solid var(--line); }
+  .hero { background:
+    radial-gradient(circle at 80% 10%, rgba(217,119,6,.18), transparent 45%),
+    repeating-linear-gradient(135deg, rgba(255,255,255,.02) 0 14px, transparent 14px 28px), var(--ink); }
+  .dots { background-image:radial-gradient(var(--line) 1px, transparent 1px); background-size:14px 14px; }
+</style>
+</head>
+<body class="font-body antialiased">
+
+<!-- NAV -->
+<header class="sticky top-0 z-50 bg-ink/95 backdrop-blur border-b border-gold/30" style="top:env(safe-area-inset-top,0px)">
+  <nav class="max-w-6xl mx-auto px-4 h-[68px] flex items-center justify-between">
+    <a href="#top" class="font-head text-xl sm:text-2xl tracking-[.18em] text-white font-bold">5 STAR <span class="text-gold">BARBERS</span></a>
+    <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+      <a href="#services" class="hover:text-gold transition">Services</a>
+      <a href="#reviews" class="hover:text-gold transition">Reviews</a>
+      <a href="#hours" class="hover:text-gold transition">Hours &amp; Location</a>
+      <a href="#hours" class="bg-gold text-black font-semibold px-4 py-2 rounded hover:bg-amber-500 transition">Walk-Ins Welcome / Book</a>
+    </div>
+    <button id="menuBtn" aria-label="Open menu" aria-expanded="false" class="md:hidden p-2 text-white">
+      <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path id="menuIcon" d="M4 7h18M4 13h18M4 19h18"/></svg>
+    </button>
+  </nav>
+  <div id="mobileMenu" class="hidden md:hidden border-t border-gold/30 bg-ink px-4 pb-4">
+    <a href="#services" class="block py-3 border-b border-white/5">Services</a>
+    <a href="#reviews" class="block py-3 border-b border-white/5">Reviews</a>
+    <a href="#hours" class="block py-3 border-b border-white/5">Hours &amp; Location</a>
+    <a href="#hours" class="block mt-4 text-center bg-gold text-black font-semibold py-3 rounded">Walk-Ins Welcome / Book</a>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="max-w-6xl mx-auto px-4 py-20 sm:py-28">
+    <div class="inline-flex flex-wrap items-center gap-x-2 gap-y-1 gold-border bg-card/80 rounded-full px-4 py-2 text-xs sm:text-sm text-zinc-200">
+      <span class="text-gold font-semibold">4.7★ Rated on Google (100+ Reviews)</span><span class="text-zinc-500">•</span><span>718 Oldham Rd, Failsworth</span>
+    </div>
+    <h1 class="font-head text-4xl sm:text-6xl lg:text-7xl text-white font-bold leading-[1.05] mt-6 max-w-4xl uppercase">Precision Cuts, Hot Towel Shaves &amp; Sharp Fades in <span class="text-gold">Failsworth</span></h1>
+    <p class="mt-6 text-lg text-zinc-300 max-w-2xl">Traditional barbering meets modern style. Walk-ins always welcome—experience why over 100 local clients rate us 5 stars.</p>
+    <div class="mt-9 flex flex-col sm:flex-row gap-3">
+      <a href="#services" class="text-center bg-gold text-black font-semibold px-7 py-3.5 rounded hover:bg-amber-500 transition">View Services &amp; Prices</a>
+      <a href="https://www.google.com/maps/search/?api=1&query=718+Oldham+Rd+Failsworth+Manchester+M35+9FD" target="_blank" rel="noopener" class="text-center gold-border text-white font-semibold px-7 py-3.5 rounded hover:bg-gold/10 transition">Get Directions</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-20 bg-ink">
+  <div class="max-w-6xl mx-auto px-4">
+    <p class="text-gold font-semibold tracking-[.25em] text-xs uppercase">The Menu</p>
+    <h2 class="font-head text-3xl sm:text-5xl text-white uppercase mt-2">Services &amp; Prices</h2>
+    <p class="text-zinc-400 mt-3">No appointment needed. Just walk in.</p>
+    <div id="menu" class="mt-10 grid md:grid-cols-2 gap-6"></div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="py-20 bg-card/40 border-y border-gold/20">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+      <div>
+        <p class="text-gold font-semibold tracking-[.25em] text-xs uppercase">Social Proof</p>
+        <h2 class="font-head text-3xl sm:text-5xl text-white uppercase mt-2">What Failsworth Says</h2>
+      </div>
+      <div class="gold-border bg-card rounded-lg px-5 py-3 flex items-center gap-4">
+        <span class="font-head text-4xl text-white">4.7</span>
+        <div><div class="text-gold text-lg tracking-widest">★★★★★</div><div class="text-xs text-zinc-400">Google rating · 100 reviews</div></div>
+      </div>
+    </div>
+    <div id="reviewGrid" class="mt-10 grid md:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+
+<!-- HOURS & LOCATION -->
+<section id="hours" class="py-20 bg-ink">
+  <div class="max-w-6xl mx-auto px-4">
+    <p class="text-gold font-semibold tracking-[.25em] text-xs uppercase">Find Us</p>
+    <h2 class="font-head text-3xl sm:text-5xl text-white uppercase mt-2">Hours &amp; Location</h2>
+    <div class="mt-10 grid lg:grid-cols-2 gap-6">
+      <div class="gold-border bg-card rounded-xl overflow-hidden flex flex-col">
+        <!-- Map preview. If you host this file on your own site, you can swap this block for a Google Maps <iframe> embed. -->
+        <a href="https://www.google.com/maps/search/?api=1&query=718+Oldham+Rd+Failsworth+Manchester+M35+9FD" target="_blank" rel="noopener" aria-label="Open 718 Oldham Rd in Google Maps" class="block relative h-56 dots bg-[#111113]">
+          <svg viewBox="0 0 400 220" class="absolute inset-0 w-full h-full" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <path d="M-10 170 L410 60" stroke="#D97706" stroke-opacity=".55" stroke-width="14" fill="none"/>
+            <path d="M-10 170 L410 60" stroke="#09090B" stroke-width="2" stroke-dasharray="10 10" fill="none"/>
+            <path d="M120 -10 L170 230 M300 -10 L260 230 M-10 40 L410 120" stroke="#3f3f46" stroke-width="6" fill="none"/>
+            <text x="30" y="168" fill="#a1a1aa" font-size="11" transform="rotate(-14 30 168)" font-family="Inter,sans-serif">Oldham Rd</text>
+            <g transform="translate(215 92)"><path d="M0 0c-14-18-22-28-22-40a22 22 0 1144 0c0 12-8 22-22 40z" fill="#D97706"/><circle cx="0" cy="-40" r="8" fill="#09090B"/></g>
+          </svg>
+          <span class="absolute bottom-3 left-3 bg-ink/90 text-xs px-3 py-1 rounded gold-border">5 Star Barbers · M35 9FD</span>
+        </a>
+        <div class="p-6">
+          <h3 class="font-head text-xl text-white uppercase tracking-wide">5 Star Barbers</h3>
+          <address class="not-italic text-zinc-300 mt-2 leading-relaxed">718 Oldham Rd, Failsworth<br>Manchester M35 9FD</address>
+          <a href="https://www.google.com/maps/search/?api=1&query=718+Oldham+Rd+Failsworth+Manchester+M35+9FD" target="_blank" rel="noopener" class="inline-block mt-5 bg-gold text-black font-semibold px-6 py-3 rounded hover:bg-amber-500 transition">Open in Google Maps</a>
+        </div>
+      </div>
+
+      <div class="gold-border bg-card rounded-xl p-6 sm:p-8">
+        <div class="flex items-center justify-between">
+          <h3 class="font-head text-xl text-white uppercase tracking-wide">Opening Hours</h3>
+          <span id="status" class="text-xs font-semibold px-3 py-1 rounded-full bg-zinc-800 text-zinc-300">Checking…</span>
+        </div>
+        <table class="w-full mt-5 text-left">
+          <tbody>
+            <tr id="row-week" class="border-b border-white/10"><td class="py-4 px-3 rounded-l">Monday – Saturday</td><td class="py-4 px-3 text-right rounded-r">9:00 AM – 6:00 PM</td></tr>
+            <tr id="row-sun"><td class="py-4 px-3 rounded-l">Sunday</td><td class="py-4 px-3 text-right rounded-r">10:00 AM – 4:00 PM</td></tr>
+          </tbody>
+        </table>
+        <p class="mt-5 text-sm text-zinc-400 gold-border rounded-lg p-4 bg-ink/60">Walk-ins welcome every day — no appointment needed.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="border-t border-gold/30 bg-card/60">
+  <div class="max-w-6xl mx-auto px-4 py-12 grid sm:grid-cols-3 gap-8 text-sm">
+    <div>
+      <div class="font-head text-xl tracking-[.18em] text-white font-bold">5 STAR <span class="text-gold">BARBERS</span></div>
+      <address class="not-italic text-zinc-400 mt-3 leading-relaxed">718 Oldham Rd, Failsworth, M35 9FD</address>
+    </div>
+    <div class="text-zinc-400">
+      <div class="text-white font-semibold mb-2">Opening Hours</div>
+      Mon – Sat: 9:00 AM – 6:00 PM<br>Sun: 10:00 AM – 4:00 PM<br>Walk-ins welcome
+    </div>
+    <div>
+      <div class="text-white font-semibold mb-2">Quick Links</div>
+      <ul class="space-y-1 text-zinc-400">
+        <li><a class="hover:text-gold" href="#services">Services</a></li>
+        <li><a class="hover:text-gold" href="#reviews">Reviews</a></li>
+        <li><a class="hover:text-gold" href="#hours">Hours &amp; Location</a></li>
+        <li><a class="hover:text-gold" href="#top">Back to top ↑</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-white/5 text-center text-xs text-zinc-500 py-5">© <span id="yr"></span> 5 Star Barbers. All rights reserved.</div>
+</footer>
+
+<script>
+// ===== EDIT PRICES & SERVICES HERE =====
+const MENU = [
+  { title: "Haircuts & Styling", items: [
+    ["Scissor Cut", 16, "Tailored scissor cut, wash & style"],
+    ["Long Haircut", 18, "Restyle, layering & blow-dry finish"],
+    ["Hair Shape-Up", 10, "Crisp hairline, neck & edge-up"],
+    ["Head Shave", 12, "Smooth full-head razor or clipper shave"] ]},
+  { title: "Beard & Shaves", items: [
+    ["Straight Razor Shave", 15, "Traditional hot towel & straight razor wet shave"],
+    ["Beard Conditioning", 10, "Beard trim, shape, hot towel & nourishing beard oil"],
+    ["Standard Shave", 12, "Clean, close shave & soothing aftershave balm"] ]},
+  { title: "Grooming & Colour", items: [
+    ["Hair Colouring", 25, "Natural coverage or fresh colour refresh"],
+    ["Eyebrow Tinting", 8, "Defined, natural brow tint & tidy"],
+    ["Facial Waxing", 8, "Quick, clean nose, ear or brow wax"] ]}
+];
+// ===== EDIT REVIEWS HERE =====
+const REVIEWS = [
+  ["Danny M.", "Best fade I’ve had in Manchester. Sharp lines, perfectly blended, and the barber took his time to get it right. Won’t go anywhere else now.", "2 months ago"],
+  ["Imran K.", "Lovely lads, always friendly and the shop is spotless. Straight razor shave was spot on. Great value for Oldham Road.", "3 weeks ago"],
+  ["Chris T.", "Walked in on a Saturday and was in the chair in minutes. Real attention to detail on the beard trim. Highly recommend to anyone in Failsworth.", "a month ago"]
+];
+
+const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");
+document.getElementById("menu").innerHTML = MENU.map(c => `
+  <div class="gold-border bg-card rounded-xl p-6 sm:p-8 ${c.title.startsWith("Grooming") ? "md:col-span-2" : ""}">
+    <h3 class="font-head text-2xl text-gold uppercase tracking-wide mb-4">${esc(c.title)}</h3>
+    <ul class="${c.title.startsWith("Grooming") ? "md:grid md:grid-cols-2 md:gap-x-10" : ""}">
+      ${c.items.map(([n,p,d]) => `
+      <li class="py-4 border-b border-white/10 last:border-0">
+        <div class="flex items-baseline gap-3">
+          <span class="text-white font-semibold">${esc(n)}</span>
+          <span class="flex-1 border-b border-dotted border-zinc-600 translate-y-[-4px]"></span>
+          <span class="font-head text-xl text-gold">£${p}</span>
+        </div>
+        <p class="text-sm text-zinc-400 mt-1">${esc(d)}</p>
+      </li>`).join("")}
+    </ul>
+  </div>`).join("");
+
+document.getElementById("reviewGrid").innerHTML = REVIEWS.map(([n,t,w]) => `
+  <figure class="gold-border bg-card rounded-xl p-6 flex flex-col">
+    <div class="text-gold tracking-widest text-lg">★★★★★</div>
+    <blockquote class="mt-3 text-zinc-300 leading-relaxed flex-1">“${esc(t)}”</blockquote>
+    <figcaption class="mt-5 flex items-center gap-3 text-sm">
+      <span class="w-9 h-9 rounded-full bg-gold/20 text-gold font-semibold flex items-center justify-center">${esc(n[0])}</span>
+      <span><span class="text-white font-semibold block">${esc(n)}</span><span class="text-zinc-500">${esc(w)} · Google review</span></span>
+    </figcaption>
+  </figure>`).join("");
+
+// Mobile menu
+const btn = document.getElementById("menuBtn"), mm = document.getElementById("mobileMenu"), ic = document.getElementById("menuIcon");
+const setMenu = open => { mm.classList.toggle("hidden", !open); btn.setAttribute("aria-expanded", open); ic.setAttribute("d", open ? "M5 5l16 16M21 5L5 21" : "M4 7h18M4 13h18M4 19h18"); };
+btn.addEventListener("click", () => setMenu(mm.classList.contains("hidden")));
+mm.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setMenu(false)));
+
+// Today's hours (UK time) + open/closed status
+(function () {
+  const parts = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", weekday: "short", hour: "numeric", minute: "numeric", hour12: false }).formatToParts(new Date());
+  const get = t => parts.find(p => p.type === t).value;
+  const sun = get("weekday") === "Sun";
+  const mins = (+get("hour") % 24) * 60 + +get("minute");
+  const [open, close] = sun ? [600, 960] : [540, 1080];
+  const row = document.getElementById(sun ? "row-sun" : "row-week");
+  row.classList.add("bg-gold/15");
+  row.querySelectorAll("td").forEach(td => td.classList.add("text-white", "font-semibold"));
+  row.firstElementChild.innerHTML += ' <span class="ml-2 text-[10px] uppercase tracking-wider bg-gold text-black px-2 py-0.5 rounded">Today</span>';
+  const isOpen = mins >= open && mins < close;
+  const s = document.getElementById("status");
+  s.textContent = isOpen ? "Open now" : "Closed now";
+  s.className = "text-xs font-semibold px-3 py-1 rounded-full " + (isOpen ? "bg-emerald-500/20 text-emerald-400" : "bg-red-500/20 text-red-400");
+})();
+document.getElementById("yr").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
